@@ -1,0 +1,6 @@
+# python -m code.predict 的最小依赖；不构建向量知识库。
+# Python >= 3.10（建议 3.13）；--export-only 只需 python-docx。
+python-docx>=1.1.0
+openai>=1.30.0
+# 仅 Windows .doc -> .docx 需要已安装 Word 和 pywin32。
+pywin32>=306; platform_system == "Windows"
